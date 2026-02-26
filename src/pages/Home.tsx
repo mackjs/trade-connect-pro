@@ -98,12 +98,16 @@ const Home = () => {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <span className="text-xl font-bold text-gradient">FXPipsLog</span>
           <div className="flex items-center gap-3">
-            <Link to="/dashboard">
-              <Button variant="ghost" size="sm">
-                Dashboard
-              </Button>
+            <Link to="/about">
+              <Button variant="ghost" size="sm">About</Button>
             </Link>
-            <Link to="/dashboard">
+            <Link to="/contact">
+              <Button variant="ghost" size="sm">Contact</Button>
+            </Link>
+            <Link to="/auth">
+              <Button variant="ghost" size="sm">Sign In</Button>
+            </Link>
+            <Link to="/auth">
               <Button size="sm" className="bg-gradient-primary text-primary-foreground font-semibold">
                 Start Free Trial
               </Button>
@@ -333,15 +337,15 @@ const Home = () => {
             © {new Date().getFullYear()} FXPipsLog. All rights reserved.
           </span>
           <div className="flex items-center gap-6 text-sm text-muted-foreground">
-            <a href="#" className="hover:text-foreground transition-colors">
-              Privacy
-            </a>
-            <a href="#" className="hover:text-foreground transition-colors">
-              Terms
-            </a>
-            <a href="#" className="hover:text-foreground transition-colors">
+            <Link to="/about" className="hover:text-foreground transition-colors">
+              About
+            </Link>
+            <Link to="/contact" className="hover:text-foreground transition-colors">
               Contact
-            </a>
+            </Link>
+            <Link to="/auth" className="hover:text-foreground transition-colors">
+              Sign In
+            </Link>
           </div>
         </div>
       </footer>
