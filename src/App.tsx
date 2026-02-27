@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import Trades from "./pages/Trades";
 import Brokers from "./pages/Brokers";
 import Admin from "./pages/Admin";
+import CpAdmin from "./pages/CpAdmin";
 import Settings from "./pages/Settings";
 import Auth from "./pages/Auth";
 import ResetPassword from "./pages/ResetPassword";
@@ -29,6 +30,7 @@ const App = () => (
           <Route path="/trades" element={<Trades />} />
           <Route path="/brokers" element={<Brokers />} />
           <Route path="/admin" element={<Admin />} />
+          <Route path="/cpadmin" element={<CpAdmin />} />
           <Route path="/settings" element={<Settings />} />
           <Route path="/auth" element={<Auth />} />
           <Route path="/reset-password" element={<ResetPassword />} />

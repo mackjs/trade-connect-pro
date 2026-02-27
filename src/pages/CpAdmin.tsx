@@ -24,15 +24,11 @@ const CpAdmin = () => {
       return;
     }
 
-    // Check if user has admin role
-    const { data: roleData, error: roleError } = await supabase
-      .from("user_roles")
-      .select("role")
-      .eq("user_id", data.user.id)
-      .eq("role", "admin")
-      .maybeSingle();
+    // Check if user has admin role using the has_role function
+    const { data: isAdmin, error: roleError } = await supabase
+      .rpc("has_role", { _user_id: data.user.id, _role: "admin" });
 
-    if (roleError || !roleData) {
+    if (roleError || !isAdmin) {
       await supabase.auth.signOut();
       toast({ title: "Access denied", description: "You do not have admin privileges.", variant: "destructive" });
       setLoading(false);

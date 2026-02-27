@@ -4,7 +4,7 @@ import {
   FileText,
   Building2,
   Settings,
-  Shield,
+  
   TrendingUp,
   ChevronLeft,
   ChevronRight,
@@ -18,7 +18,7 @@ const navItems = [
   { to: "/", icon: LayoutDashboard, label: "Dashboard" },
   { to: "/trades", icon: FileText, label: "Trade Journal" },
   { to: "/brokers", icon: Building2, label: "Brokers" },
-  { to: "/admin", icon: Shield, label: "Admin" },
+  
   { to: "/settings", icon: Settings, label: "Settings" },
 ];
 
