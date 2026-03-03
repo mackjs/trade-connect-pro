@@ -14,6 +14,102 @@ export type Database = {
   }
   public: {
     Tables: {
+      broker_countries: {
+        Row: {
+          broker_id: string
+          country_id: string
+          id: string
+        }
+        Insert: {
+          broker_id: string
+          country_id: string
+          id?: string
+        }
+        Update: {
+          broker_id?: string
+          country_id?: string
+          id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "broker_countries_broker_id_fkey"
+            columns: ["broker_id"]
+            isOneToOne: false
+            referencedRelation: "brokers"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "broker_countries_country_id_fkey"
+            columns: ["country_id"]
+            isOneToOne: false
+            referencedRelation: "countries"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      brokers: {
+        Row: {
+          created_at: string
+          description: string | null
+          display_priority: number
+          id: string
+          is_active: boolean
+          is_featured: boolean
+          logo_url: string | null
+          mt_server_details: string | null
+          name: string
+          referral_link: string | null
+          updated_at: string
+        }
+        Insert: {
+          created_at?: string
+          description?: string | null
+          display_priority?: number
+          id?: string
+          is_active?: boolean
+          is_featured?: boolean
+          logo_url?: string | null
+          mt_server_details?: string | null
+          name: string
+          referral_link?: string | null
+          updated_at?: string
+        }
+        Update: {
+          created_at?: string
+          description?: string | null
+          display_priority?: number
+          id?: string
+          is_active?: boolean
+          is_featured?: boolean
+          logo_url?: string | null
+          mt_server_details?: string | null
+          name?: string
+          referral_link?: string | null
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      countries: {
+        Row: {
+          code: string
+          created_at: string
+          id: string
+          name: string
+        }
+        Insert: {
+          code: string
+          created_at?: string
+          id?: string
+          name: string
+        }
+        Update: {
+          code?: string
+          created_at?: string
+          id?: string
+          name?: string
+        }
+        Relationships: []
+      }
       profiles: {
         Row: {
           avatar_url: string | null
