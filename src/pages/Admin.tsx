@@ -5,39 +5,11 @@ import { useState } from "react";
 import { Building2, Globe, Users, TrendingUp, Star, Eye, EyeOff } from "lucide-react";
 import { Switch } from "@/components/ui/switch";
 
-// Mock visit data
-const dailyVisits = [
-  { day: "Mon", visits: 120, unique: 89 },
-  { day: "Tue", visits: 145, unique: 102 },
-  { day: "Wed", visits: 132, unique: 94 },
-  { day: "Thu", visits: 168, unique: 121 },
-  { day: "Fri", visits: 189, unique: 140 },
-  { day: "Sat", visits: 95, unique: 68 },
-  { day: "Sun", visits: 78, unique: 55 },
-];
-
-const weeklyVisits = [
-  { week: "W1", visits: 820, unique: 580 },
-  { week: "W2", visits: 940, unique: 650 },
-  { week: "W3", visits: 1100, unique: 780 },
-  { week: "W4", visits: 1050, unique: 720 },
-];
-
-const monthlyVisits = [
-  { month: "Sep", visits: 2800, unique: 1900 },
-  { month: "Oct", visits: 3200, unique: 2200 },
-  { month: "Nov", visits: 3600, unique: 2500 },
-  { month: "Dec", visits: 3100, unique: 2100 },
-  { month: "Jan", visits: 3900, unique: 2700 },
-  { month: "Feb", visits: 4200, unique: 2950 },
-];
-
 const Admin = () => {
   const [activeTab, setActiveTab] = useState<"brokers" | "countries" | "analytics">("brokers");
   const [brokerStates, setBrokerStates] = useState<Record<string, boolean>>(
     Object.fromEntries(mockBrokers.map((b) => [b.id, b.isActive]))
   );
-  const [visitPeriod, setVisitPeriod] = useState<"daily" | "weekly" | "monthly">("daily");
 
   const toggleBroker = (id: string) => {
     setBrokerStates((prev) => ({ ...prev, [id]: !prev[id] }));
