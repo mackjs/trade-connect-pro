@@ -15,9 +15,6 @@ const Admin = () => {
     setBrokerStates((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
-  const visitData = visitPeriod === "daily" ? dailyVisits : visitPeriod === "weekly" ? weeklyVisits : monthlyVisits;
-  const visitXKey = visitPeriod === "daily" ? "day" : visitPeriod === "weekly" ? "week" : "month";
-
   return (
     <DashboardLayout>
       <div className="animate-fade-in">
