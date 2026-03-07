@@ -1,9 +1,9 @@
 import { DashboardLayout } from "@/components/DashboardLayout";
+import { AdminAnalytics } from "@/components/AdminAnalytics";
 import { mockBrokers, mockCountries } from "@/lib/mockData";
 import { useState } from "react";
-import { Building2, Globe, Users, TrendingUp, Star, Check, X, Eye, EyeOff, Wifi, WifiOff, CreditCard, CalendarDays, BarChart3 } from "lucide-react";
+import { Building2, Globe, Users, TrendingUp, Star, Eye, EyeOff } from "lucide-react";
 import { Switch } from "@/components/ui/switch";
-import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar, Legend } from "recharts";
 
 // Mock visit data
 const dailyVisits = [
